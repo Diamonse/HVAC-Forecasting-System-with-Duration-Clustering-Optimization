@@ -1,8 +1,12 @@
 pandas
 numpy
+scipy
 matplotlib
 seaborn
 scikit-learn
 xgboost
 statsmodels
 plotly
+nbformat
+jupyter
+pytest
